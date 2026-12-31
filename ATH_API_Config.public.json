@@ -1,0 +1,13 @@
+{
+  "brand": "ATH CHEAT",
+  "sdkVersion": "1.1.2",
+  "apiBaseUrl": "https://athcheat.shop",
+  "verifyEndpoint": "/api/sdk/verify",
+  "packageName": "demoncheat",
+  "packageToken": "2d79c54cce20c27f3c9f06554f3822bb6d5add3cac9e760dc5f9e74248908382",
+  "hmacSecret": "fc8e894d94c343952b907b168b81ed44d910e227dcfcd41ba48adaef77690256",
+  "bundleId": "com.demon.ios",
+  "maxDevices": 1,
+  "injectPolicy": "allowed",
+  "maxDylibs": 3
+}
